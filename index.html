@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe0ef">
+<title>Happy 1st Monthsary, Bebi! 💗</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Trebuchet MS",Arial,sans-serif;background:linear-gradient(135deg,#ffe0ef,#fff0f6,#ffd1e6);min-height:100vh;overflow-x:hidden;color:#a83e70;text-align:center}
+.container{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:25px 15px 35px}
+.card{background:rgba(255,255,255,.9);width:100%;max-width:470px;padding:34px 22px;border-radius:30px;box-shadow:0 10px 35px rgba(210,80,140,.2);border:2px solid white;position:relative;z-index:2}
+.cat{font-size:62px;margin-bottom:10px;animation:bounce 2s infinite}
+h1{color:#e45b99;font-size:clamp(24px,6vw,30px);margin-bottom:12px}
+.subtitle{font-size:15px;color:#bb6790;margin-bottom:24px}
+.envelope{font-size:82px;cursor:pointer;display:inline-block;transition:.3s;animation:pulse 1.5s infinite}
+.envelope:hover{transform:scale(1.12)}
+.hint{font-size:13px;color:#d77ba5;margin-top:10px;line-height:1.6}
+.letter{display:none;margin-top:24px;text-align:left;background:#fff3f8;border:2px dashed #f3a2c3;border-radius:20px;padding:21px;line-height:1.8;font-size:14px;animation:appear 1s ease}
+.letter h2{text-align:center;color:#e45b99;margin-bottom:15px}
+.letter p{margin-bottom:12px}
+button{background:#f47eae;color:white;border:0;padding:13px 22px;border-radius:30px;font-size:14px;font-weight:bold;cursor:pointer;margin-top:19px;box-shadow:0 5px 12px rgba(230,100,160,.25)}
+button:hover{background:#e65c99}
+.extra{display:none;margin-top:20px;color:#dc5895;font-weight:bold;line-height:1.8;animation:appear 1s ease}
+.spotify-wrap{display:none;margin-top:22px;animation:appear 1s ease;text-align:left}
+.spotify-heading{font-weight:bold;color:#c54c84;font-size:14px;margin-bottom:9px;text-align:center}
+.spotify-wrap iframe{display:block;width:100%;height:152px;border:0;border-radius:13px}
+.spotify-note{font-size:11px;color:#b77b98;line-height:1.5;margin-top:8px;text-align:center}
+.footer{margin-top:25px;font-size:12px;color:#cc7b9e}
+.floating{position:fixed;bottom:-40px;font-size:22px;pointer-events:none;animation:floatUp linear forwards;z-index:1}
+.confetti{position:fixed;width:9px;height:13px;top:-20px;z-index:10;pointer-events:none;animation:fall 3s linear forwards}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes pulse{50%{transform:scale(1.08)}}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+@media(max-width:380px){.card{padding:27px 16px}.letter{padding:17px}.envelope{font-size:72px}}
+</style>
+</head>
+<body>
+<div class="container">
+ <main class="card">
+  <div class="cat">🐱🎀</div>
+  <h1>Happy 1st Monthsary!</h1>
+  <p class="subtitle">To my favorite person, my pretty little Bebi 💗</p>
+  <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open your surprise" onclick="openLetter()">💌</div>
+  <p class="hint" id="hint">You have a little surprise!<br>Tap the letter to open it ♡</p>
+
+  <section class="letter" id="letter">
+   <h2>Dear Bebi, 💗</h2>
+   <p>Happy first monthsary, my love!</p>
+   <p>I just want to say how happy and thankful I am to have you in my life. It may only be our first month together, but you've already given me so many reasons to smile.</p>
+   <p>Thank you for being you, for making my days brighter, and for giving me a kind of happiness I never want to lose.</p>
+   <p>I know we won't always have perfect days, but I promise to keep choosing you, loving you, understanding you, and growing with you.</p>
+   <p>This is just our first month, and I can't wait for all the memories, laughs, adventures, and little moments we're going to share.</p>
+   <p>I hope you never forget how special you are to me. You're my favorite notification, my favorite person, and my favorite everything.</p>
+   <p style="text-align:center;font-size:19px">I love you so much, Bebi! 💗🐱</p>
+   <p style="text-align:right">Forever yours,<br>Tobie ♡</p>
+  </section>
+
+  <section class="spotify-wrap" id="spotify">
+   <p class="spotify-heading">☀️ Our song for this little moment</p>
+   <iframe
+    src="https://open.spotify.com/embed/track/1fzAuUVbzlhZ1lJAx9PtY6?utm_source=generator"
+    title="Daylight by Taylor Swift on Spotify"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    loading="lazy">
+   </iframe>
+   <p class="spotify-note">Tap ▶ on the Spotify player to listen to “Daylight” 💗<br>Spotify may ask you to sign in or open its app.</p>
+  </section>
+
+  <button id="surpriseBtn" onclick="showExtra()" style="display:none">One more surprise? 🎀</button>
+  <section class="extra" id="extra">
+   <div style="font-size:52px">🐱💗🐱</div>
+   If I could choose again,<br>I'd still choose you.<br>
+   Today, tomorrow, and every day after that.<br>
+   <span style="font-size:23px">I LOVE YOU, BEBI! 💕</span>
+  </section>
+  <div class="footer">Made with all my love ♡<br>Happy 1st Monthsary, Bebi!</div>
+ </main>
+</div>
+<script>
+let opened=false;
+function openLetter(){
+ if(opened)return;
+ opened=true;
+ document.getElementById("letter").style.display="block";
+ document.getElementById("spotify").style.display="block";
+ document.getElementById("hint").innerHTML="Surprise, my love! I made this just for you. 💗";
+ document.getElementById("surpriseBtn").style.display="inline-block";
+ document.getElementById("envelope").innerHTML="💝";
+ confetti();
+}
+document.getElementById("envelope").addEventListener("keydown",e=>{
+ if(e.key==="Enter"||e.key===" "){e.preventDefault();openLetter();}
+});
+function showExtra(){
+ document.getElementById("extra").style.display="block";
+ document.getElementById("surpriseBtn").innerHTML="You are loved! 💗";
+ confetti();
+}
+function confetti(){
+ const colors=["#ff69a6","#ffb6d5","#ffdf80","#f5a3ff","#ffffff","#ff8fae"];
+ for(let i=0;i<100;i++){
+  const piece=document.createElement("div");
+  piece.className="confetti";
+  piece.style.left=Math.random()*100+"vw";
+  piece.style.backgroundColor=colors[Math.floor(Math.random()*colors.length)];
+  piece.style.animationDuration=(2+Math.random()*3)+"s";
+  piece.style.animationDelay=Math.random()*1.5+"s";
+  document.body.appendChild(piece);
+  setTimeout(()=>piece.remove(),6000);
+ }
+}
+const decorations=["💗","💕","🐾","🎀","♡","🐱"];
+function createFloating(){
+ const item=document.createElement("div");
+ item.className="floating";
+ item.textContent=decorations[Math.floor(Math.random()*decorations.length)];
+ item.style.left=Math.random()*100+"vw";
+ item.style.animationDuration=(5+Math.random()*5)+"s";
+ document.body.appendChild(item);
+ setTimeout(()=>item.remove(),10000);
+}
+setInterval(createFloating,700);
+</script>
+</body>
+</html>
